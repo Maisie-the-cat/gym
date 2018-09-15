@@ -15,13 +15,11 @@ RUN \
     apt-get install -y \ 
         python-setuptools \
         python-pip \
-        libpq-dev \
         zlib1g-dev \
         libjpeg-dev \
         curl \
         cmake \
         swig \
-        python-opengl \
         python-numpy \
         python-pyglet \
         python3-opengl \
